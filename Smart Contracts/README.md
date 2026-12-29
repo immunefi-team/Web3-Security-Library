@@ -41,3 +41,4 @@ Low-level programming language designed for developing highly optimized smart co
 
 # Resources:
 - [Smart Contract Sanctuary (tintinweb)](https://github.com/tintinweb/smart-contract-sanctuary)
+- [EVM L2, Bridge, and Rollup Security Checklist (Hackerbane)](https://hackerbane.com/research/evm-l2-bridge-and-rollup-security-checklist) - Technical review checklist covering cross-chain message replay, L1-to-L2 alias/retryable edge cases, sequencer/forced-inclusion paths, and bridge proof validation.
